@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches & logs
+.cache/
+*.log
+tmp/
+.hyperframes/
+
+# Local media / rendered outputs (keep .gitkeep tracked)
+reels-studio/raw-videos/*
+!reels-studio/raw-videos/.gitkeep
+reels-studio/export/*
+!reels-studio/export/.gitkeep
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

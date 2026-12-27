@@ -1,0 +1,26 @@
+{
+  "name": "reels-studio",
+  "version": "1.0.0",
+  "description": "Free/open-source Arabic Reels production setup with HyperFrames, FFmpeg, OpenAI Whisper, and Edge TTS",
+  "main": "index.js",
+  "scripts": {
+    "doctor": "hyperframes doctor",
+    "lint:template": "hyperframes lint templates/arabic-reel",
+    "render:template": "hyperframes render templates/arabic-reel --output reels-studio/export/sample-arabic-reel.mp4 --fps 24 --no-browser-gpu",
+    "tts:ar": ".venv/bin/python scripts/tts_ar.py",
+    "transcribe:ar": ".venv/bin/python scripts/transcribe_ar.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bvp7bfv9zn-lang/my-first-project.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bvp7bfv9zn-lang/my-first-project/issues"
+  },
+  "homepage": "https://github.com/bvp7bfv9zn-lang/my-first-project#readme",
+  "dependencies": {
+    "hyperframes": "^0.10.78"
+  }
+}
